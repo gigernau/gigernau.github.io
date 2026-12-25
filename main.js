@@ -73,8 +73,8 @@ const LAYERS = [
   ['#0f3a42',1,'2025 – ',['Funzionario tecnico per l’informatica','IT Technical Officer'],['Centro Alti Studi per la Difesa, Roma','Centre for Higher Defence Studies, Rome'],
     [['Infrastrutture informatiche, reti e sistemi audiovisivi.','IT infrastructure, networks and audiovisual systems.'],['Pianificazione tecnologica e documentazione tecnica per gli acquisti pubblici.','Technology planning and technical documentation for public procurement.']]],
   ['#ffffff',0,'2023 – ',['Dottorato in Cybersecurity','PhD in Cybersecurity'],['CASD, Scuola Superiore Universitaria. Supervisore: Alessio Merlo','CASD, Scuola Superiore Universitaria. Supervisor: Alessio Merlo'],
-    [['Covert channel su GPU, decodificati da un modello addestrato sulle metriche hardware.','GPU covert channels, decoded by a model trained on hardware metrics.'],['Classificazione iperspettrale con IA spiegabile, camouflage e zero-watermarking.','Hyperspectral classification with explainable AI, camouflage and zero-watermarking.']]],
-  ['#f6a9c0',0,'2022 – 2023',['Research Fellow','Research Fellow'],['ICAR-CNR, Istituto di Calcolo e Reti ad Alte Prestazioni','ICAR-CNR, Institute for High-Performance Computing and Networking'],
+    [['Covert channel su GPU, decodificati da un modello addestrato sulle metriche hardware.','GPU covert channels, decoded by a model trained on hardware metrics.'],['Classificazione iperspettrale con IA spiegabile, camouflage e uno zero-watermarking che ne rileva le manomissioni.','Hyperspectral classification with explainable AI, camouflage, and zero-watermarking that detects its tampering.']]],
+  ['#f6a9c0',0,'2022 – 2023',['Assegnista di ricerca','Research Fellow'],['ICAR-CNR, Istituto di Calcolo e Reti ad Alte Prestazioni','ICAR-CNR, Institute for High-Performance Computing and Networking'],
     [['Progetto MEDIA: risonanza magnetica per la diagnostica prima e dopo l’impianto di protesi.','MEDIA project: MRI imaging before and after prosthesis implants.'],['Segmentazione e modelli 3D delle ossa per impianti su misura, con Python, PyTorch e CUDA.','Bone segmentation and 3D models for patient-specific implants, with Python, PyTorch and CUDA.']]],
   ['#d42a66',1,'2022 – 2023',['Quantum computing e HPC','Quantum computing and HPC'],['Quantum Computing Academy, Napoli. HPC Summer School, Pavia','Quantum Computing Academy, Naples. HPC Summer School, Pavia'],
     [['Qiskit, mitigazione dell’errore, algoritmi di Grover e Shor, QAOA, crittografia quantistica.','Qiskit, error mitigation, Grover’s and Shor’s algorithms, QAOA, quantum cryptography.'],['CUDA, OpenMP e cluster computing su Marconi100.','CUDA, OpenMP and cluster computing on Marconi100.']]],
@@ -90,7 +90,7 @@ const SKILLS = [
   [['Cybersecurity','Cybersecurity'],['Covert channel, side channel, information hiding, zero-watermarking','Covert channels, side channels, information hiding, zero-watermarking']],
   [['Calcolo ad alte prestazioni','High-performance computing'],['CUDA, OpenMP, cluster','CUDA, OpenMP, clusters']],
   [['Quantum computing','Quantum computing'],['Qiskit, QML, QAOA','Qiskit, QML, QAOA']],
-  [['Lingue','Languages'],['Italiano (madrelingua), inglese (buono)','Italian (native), English (good)']]
+  [['Lingue','Languages'],['Italiano (madrelingua), inglese (C1)','Italian (native), English (C1)']]
 ];
 function drawCV(){
   const k = lang === 'it' ? 0 : 1, was = [...document.querySelectorAll('#layers details')].map(d => d.open);
